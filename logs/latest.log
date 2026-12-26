@@ -1,0 +1,228 @@
+[14:15:43] [main/INFO]: ModLauncher running: args [--launchTarget, neoforgeserver, --fml.neoForgeVersion, 21.8.53, --fml.fmlVersion, 9.0.18, --fml.mcVersion, 1.21.8, --fml.neoFormVersion, 20250717.133445]
+[14:15:43] [main/INFO]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.11+10-LTS
+[14:15:43] [main/INFO]: ModLauncher 9.0 starting: java version 21.0.11 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[14:15:47] [main/INFO]: ImmediateWindowProvider not loading because launch target is neoforgeserver
+[14:15:47] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/tomat/Documents/NeoForge%20Server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2388!/ Service=ModLauncher Env=SERVER
+[14:15:47] [main/INFO]: Found mod file "server-1.21.8-20250717.133445-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.8.53:server]
+[14:15:47] [main/INFO]: Found mod file "neoforge-21.8.53-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries\net\neoforged\neoforge\21.8.53\neoforge-21.8.53-universal.jar]], reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "appleskin-neoforge-mc1.21.6-3.0.8.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "Aquaculture-1.21.7-2.8.3.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "balm-neoforge-1.21.8-21.8.10.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "carryon-neoforge-1.21.8-2.7.1.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "cloth-config-19.0.147-neoforge.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "easy-villagers-neoforge-1.21.8-1.1.42.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "elytra_chestplate-2.5+mod1.21.4-1.21.7.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "enchdesc-neoforge-1.21.8-21.8.1.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "framework-neoforge-1.21.8-0.12.3.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "goldenhopper-neoforge-1.21.8-1.6.3.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "Jade-1.21.8-NeoForge-19.1.0.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "jei-1.21.8-neoforge-24.2.0.6.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "konkrete_neoforge_1.9.12_MC_1.21.6.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found library file "kotlinforforge-5.12.0-all.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "mineornaments-0.1.0.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "prickle-neoforge-1.21.8-21.8.2.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "sophisticatedcore-1.21.8-1.4.59.2077.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "sophisticatedstorage-1.21.8-1.5.64.1902.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "StorageDrawers-neoforge-1.21.8-18.3.2.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "tia-neoforge-1.21.7-1.2.3.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "toms_storage-1.21.8-2.6.0.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "travelersbackpack-neoforge-1.21.8-10.8.3.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "waystones-neoforge-1.21.8-21.8.5.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:47] [main/INFO]: Found mod file "worldedit-mod-7.3.16.jar" [locator: {mods folder locator at C:\Users\tomat\Documents\NeoForge Server\mods}, reader: mod manifest]
+[14:15:48] [main/INFO]: Found 15 dependencies adding them to mods collection
+[14:15:48] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.8.53-universal.jar, locator: jarinjar, reader: mod manifest]
+[14:15:48] [main/INFO]: Found mod file "kuma-api-neoforge-21.8.5+1.21.8.jar" [parent: balm-neoforge-1.21.8-21.8.10.jar, locator: jarinjar, reader: mod manifest]
+[14:15:48] [main/INFO]: Found library file "kotlinx-coroutines-jdk8-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.8.53.jar" [parent: neoforge-21.8.53-universal.jar, locator: jarinjar, reader: mod manifest]
+[14:15:48] [main/INFO]: Found library file "kotlin-stdlib-jdk7-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: Found library file "kotlin-stdlib-jdk8-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: Found library file "thedarkcolour.kfflang-5.12.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar, reader: mod manifest]
+[14:15:48] [main/INFO]: Found mod file "worldeditcui-protocol-neoforge-mc1.21.8-4.0.2.jar" [parent: worldedit-mod-7.3.16.jar, locator: jarinjar, reader: mod manifest]
+[14:15:48] [main/INFO]: Found gamelibrary file "thedarkcolour.kfflib-5.12.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar, reader: mod manifest]
+[14:15:48] [main/INFO]: Found library file "kotlinx-serialization-core-jvm-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: Found mod file "thedarkcolour.kffmod-5.12.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar, reader: mod manifest]
+[14:15:48] [main/INFO]: Found library file "kotlin-stdlib-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: Found library file "kotlin-reflect-2.4.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: Found library file "kotlinx-serialization-json-jvm-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: Found library file "kotlinx-coroutines-core-jvm-1.11.0.jar" [parent: kotlinforforge-5.12.0-all.jar, locator: jarinjar]
+[14:15:48] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		AppleSkin 3.0.8+mc1.21.6 (appleskin)
+		Aquaculture 2 2.8.3 (aquaculture)
+		Balm 21.8.10 (balm)
+		Carry On 2.7.1 (carryon)
+		Cloth Config v19 API 19.0.147 (cloth_config)
+		Easy Villagers 1.21.8-1.1.42 (easy_villagers)
+		Elytra Chestplate 鞘翅胸甲 2.5+mod1.21.4-1.21.7 (elytra_chestplate)
+		EnchantmentDescriptions 21.8.1 (enchdesc)
+		Framework 0.12.3 (framework)
+		Golden Hopper 1.6.3 (goldenhopper)
+		Jade 19.1.0+neoforge (jade)
+		Just Enough Items 24.2.0.6 (jei)
+		Konkrete 1.9.12 (konkrete)
+		Kotlin For Forge 5.12.0 (kotlinforforge)
+		KumaAPI 21.8.5 (kuma_api)
+		Mine Ornaments 0.1.0 (mineornaments)
+		Minecraft 1.21.8 (minecraft)
+		NeoForge 21.8.53 (neoforge)
+		PrickleMC 21.8.2 (prickle)
+		Sophisticated Core 1.4.59 (sophisticatedcore)
+		Sophisticated Storage 1.5.64 (sophisticatedstorage)
+		Storage Drawers 18.3.2 (storagedrawers)
+		Tiny Item Animations 1.2.3 (tia)
+		Tom's Simple Storage Mod 2.6.0 (toms_storage)
+		Traveler's Backpack 10.8.3 (travelersbackpack)
+		Waystones 21.8.5 (waystones)
+		WorldEdit 7.3.16+cbf4bd5 (worldedit)
+		WorldEditCUI Protocol (NeoForge) 4.0.2 (worldeditcui_protocol)
+[14:15:48] [main/WARN]: Mod Mod File: C:\Users\tomat\Documents\NeoForge Server\mods\elytra_chestplate-2.5+mod1.21.4-1.21.7.jar is using the deprecated 'lowcodefml' language loader. This warning can be fixed by simply removing the modLoader and loaderVersion settings from neoforge.mods.toml.
+[14:15:49] [main/INFO]: Compatibility level set to JAVA_18
+[14:15:49] [main/INFO]: Compatibility level set to JAVA_21
+[14:15:49] [main/INFO]: Launching target 'neoforgeserver' with arguments []
+[09čvc2026 14:15:49.470] [main/WARN] [mixin/]: Reference map 'enchdesc.refmap.json' for enchdesc.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.473] [main/WARN] [mixin/]: Reference map 'kuma_api.refmap.json' for kuma_api.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.474] [main/WARN] [mixin/]: Reference map 'jade.refmap.json' for jade.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.476] [main/WARN] [mixin/]: Reference map 'tia.refmap.json' for tia.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.479] [main/WARN] [mixin/]: Reference map 'waystones.refmap.json' for waystones.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.480] [main/WARN] [mixin/]: Reference map 'goldenhopper.refmap.json' for goldenhopper.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.482] [main/WARN] [mixin/]: Reference map 'travelersbackpack.mixins.refmap.json' for META-INF/travelersbackpack.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.483] [main/WARN] [mixin/]: Reference map 'worldedit-neoforge.mixins.refmap.json' for worldedit-neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.485] [main/WARN] [mixin/]: Reference map 'balm.refmap.json' for balm.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.487] [main/WARN] [mixin/]: Reference map 'prickle.refmap.json' for prickle.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.629] [main/WARN] [mixin/]: Reference map 'carryon.refmap.json' for carryon.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.631] [main/WARN] [mixin/]: Reference map 'framework.refmap.json' for framework.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.634] [main/WARN] [mixin/]: Reference map 'konkrete.refmap.json' for konkrete.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:49.636] [main/WARN] [mixin/]: Reference map 'konkrete.refmap.json' for konkrete.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[09čvc2026 14:15:51.472] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[09čvc2026 14:15:58.905] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.8.53, for MC 1.21.8
+[09čvc2026 14:15:59.157] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Loading v1.9.12 in server-side mode on NEOFORGE!
+[09čvc2026 14:15:59.159] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: ---------------------------
+[09čvc2026 14:15:59.160] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: KONKRETE SHIPS AND USES THE FOLLOWING LIBRARIES:
+[09čvc2026 14:15:59.161] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[09čvc2026 14:15:59.162] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Open Imaging Copyright © 2014 Dhyan Blum.
+[09čvc2026 14:15:59.162] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Open Imaging is licensed under Apache-2.0.
+[09čvc2026 14:15:59.163] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[09čvc2026 14:15:59.163] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: JsonPath Copyright © 2017 Jayway.
+[09čvc2026 14:15:59.163] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: JsonPath is licensed under Apache-2.0.
+[09čvc2026 14:15:59.163] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[09čvc2026 14:15:59.163] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Json-smart Copyright © netplex.
+[09čvc2026 14:15:59.164] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Json-smart is licensed under Apache-2.0.
+[09čvc2026 14:15:59.164] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]:  
+[09čvc2026 14:15:59.164] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Exp4j Copyright © Frank Asseg.
+[09čvc2026 14:15:59.165] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: Exp4j is licensed under Apache-2.0. https://github.com/fasseg/exp4j
+[09čvc2026 14:15:59.165] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: ---------------------------
+[09čvc2026 14:15:59.165] [modloading-worker-0/INFO] [de.keksuccino.konkrete.Konkrete/]: [KONKRETE] Server-side modules initialized and ready to use!
+[09čvc2026 14:15:59.190] [modloading-worker-0/INFO] [cz.mineornaments.MineOrnaments/]: Mine Ornaments v0.1 initialized for NeoForge 1.21.8
+[09čvc2026 14:15:59.232] [modloading-worker-0/INFO] [net.blay09.mods.balm.neoforge.config.NeoForgeBalmConfig/]: Registering config for waystones:common (COMMON) with 31 properties.
+[09čvc2026 14:15:59.751] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.neoforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
+[09čvc2026 14:16:01.074] [modloading-sync-worker/INFO] [com.tom.storagemod.StorageMod/]: Loaded Tom's Simple Storage config file toms_storage-common.toml
+[09čvc2026 14:16:01.098] [modloading-worker-0/INFO] [com.tom.storagemod.StorageMod/]: Tom's Storage Setup starting
+[09čvc2026 14:16:01.109] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 4 minecraft:clay_ball = 1 minecraft:clay
+[09čvc2026 14:16:01.109] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 4 minecraft:snowball = 1 minecraft:snow_block
+[09čvc2026 14:16:01.111] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 4 minecraft:glowstone_dust = 1 minecraft:glowstone
+[09čvc2026 14:16:01.113] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 4 minecraft:brick = 1 minecraft:bricks
+[09čvc2026 14:16:01.114] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 4 minecraft:nether_brick = 1 minecraft:nether_bricks
+[09čvc2026 14:16:01.114] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 9 minecraft:nether_wart = 1 minecraft:nether_wart_block
+[09čvc2026 14:16:01.114] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [enchdesc] Starting version check at https://updates.blamejared.com/get?n=enchdesc&gv=1.21.8&ml=neoforge
+[09čvc2026 14:16:01.114] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 4 minecraft:quartz = 1 minecraft:quartz_block
+[09čvc2026 14:16:01.116] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 9 minecraft:melon_slice = 1 minecraft:melon
+[09čvc2026 14:16:01.116] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 9 minecraft:bamboo = 1 minecraft:bamboo_block
+[09čvc2026 14:16:01.119] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New compacting rule 4 minecraft:clay_ball = 1 minecraft:clay
+[09čvc2026 14:16:01.123] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: New denied storage item storagedrawers:creative_vending_upgrade
+[09čvc2026 14:16:01.130] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: Adding ore conversions for types: c:storage_blocks, c:ingots, c:nuggets
+[09čvc2026 14:16:01.131] [modloading-worker-0/INFO] [com.jaquadro.minecraft.storagedrawers.ModServices/]: Adding ore conversions for materials: aluminum, constantan, steel, uranium, invar, tin, lead, silver, platinum, nickel, osmium, bronze, electrum
+[09čvc2026 14:16:01.317] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [enchdesc] Found status: BETA Current: 21.8.1 Target: 21.8.1
+[09čvc2026 14:16:01.318] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [easy_villagers] Starting version check at https://update.maxhenkel.de/neoforge/easy_villagers
+[09čvc2026 14:16:01.563] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [easy_villagers] Found status: BETA Current: 1.21.8-1.1.42 Target: 1.21.8-1.1.42
+[09čvc2026 14:16:01.568] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [goldenhopper] Starting version check at https://mrcrayfish.com/modupdatejson?id=goldenhopper
+[09čvc2026 14:16:01.686] [modloading-worker-0/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.neoforge.NeoForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@64e6c34b]
+[09čvc2026 14:16:01.688] [modloading-worker-0/INFO] [com.sk89q.worldedit.neoforge.NeoForgeWorldEdit/]: WorldEdit for NeoForge (version 7.3.16+cbf4bd5) is loaded
+[09čvc2026 14:16:01.703] [modloading-sync-worker/INFO] [com.tiviacz.travelersbackpack.TravelersBackpack/]: Registered the FluidEffect with Unique ID of minecraft:water for Water (Fluid Amount Required: 1000) with the ID 0
+[09čvc2026 14:16:01.704] [modloading-sync-worker/INFO] [com.tiviacz.travelersbackpack.TravelersBackpack/]: Registered the FluidEffect with Unique ID of minecraft:lava for Lava (Fluid Amount Required: 1000) with the ID 1
+[09čvc2026 14:16:01.707] [modloading-sync-worker/INFO] [com.tiviacz.travelersbackpack.TravelersBackpack/]: Registered the FluidEffect with Unique ID of travelersbackpack:potion for Uncraftable Potion (Fluid Amount Required: 250) with the ID 2
+[09čvc2026 14:16:01.707] [modloading-sync-worker/INFO] [com.tiviacz.travelersbackpack.TravelersBackpack/]: Registered the FluidEffect with Unique ID of minecraft:milk for Milk (Fluid Amount Required: 1000) with the ID 3
+[09čvc2026 14:16:01.754] [NeoForge Version Check/WARN] [net.neoforged.fml.VersionChecker/]: Failed to process update information
+com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#unexpected-json-structure
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.Gson.fromJson(Gson.java:1372) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.Gson.fromJson(Gson.java:1262) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.Gson.fromJson(Gson.java:1171) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.Gson.fromJson(Gson.java:1107) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/fml_loader@9.0.18/net.neoforged.fml.VersionChecker$1.process(VersionChecker.java:167) ~[loader-9.0.18.jar%2372!/:9.0]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) [?:?]
+	at MC-BOOTSTRAP/fml_loader@9.0.18/net.neoforged.fml.VersionChecker$1.run(VersionChecker.java:105) [loader-9.0.18.jar%2372!/:9.0]
+Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+See https://github.com/google/gson/blob/main/Troubleshooting.md#unexpected-json-structure
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.stream.JsonReader.unexpectedTokenError(JsonReader.java:1768) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.stream.JsonReader.beginObject(JsonReader.java:469) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:196) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:154) ~[gson-2.11.0.jar%23105!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.11.0/com.google.gson.Gson.fromJson(Gson.java:1361) ~[gson-2.11.0.jar%23105!/:?]
+	... 6 more
+[09čvc2026 14:16:01.756] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [travelersbackpack] Starting version check at https://gist.githubusercontent.com/Tiviacz1337/906937677aa472285dff9d6c2a189d5e/raw
+[09čvc2026 14:16:01.776] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Jade: snownee.jade.addon.vanilla.VanillaPlugin
+[09čvc2026 14:16:01.787] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Jade: snownee.jade.addon.universal.UniversalPlugin
+[09čvc2026 14:16:01.802] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Jade: snownee.jade.addon.debug.DebugPlugin
+[09čvc2026 14:16:01.804] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Jade: snownee.jade.addon.core.CorePlugin
+[09čvc2026 14:16:01.806] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Jade: snownee.jade.addon.access.AccessibilityPlugin
+[09čvc2026 14:16:01.807] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Sophisticated Storage: net.p3pp3rf1y.sophisticatedstorage.compat.jade.StorageJadePlugin
+[09čvc2026 14:16:01.807] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Easy Villagers: de.maxhenkel.easyvillagers.integration.waila.PluginEasyVillagers
+[09čvc2026 14:16:01.808] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Waystones: net.blay09.mods.waystones.compat.JadeIntegration
+[09čvc2026 14:16:01.809] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Storage Drawers: com.jaquadro.minecraft.storagedrawers.integration.Waila
+[09čvc2026 14:16:01.810] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Balm: net.blay09.mods.balm.neoforge.compat.hudinfo.NeoForgeJadeModCompat
+[09čvc2026 14:16:01.810] [modloading-sync-worker/INFO] [snownee.jade.Jade/]: Start loading plugin from Tom's Simple Storage Mod: com.tom.storagemod.jade.JadePlugin
+[09čvc2026 14:16:01.908] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [travelersbackpack] Found status: BETA Current: 10.8.3 Target: null
+[09čvc2026 14:16:01.908] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [prickle] Starting version check at https://updates.blamejared.com/get?n=prickle&gv=1.21.8&ml=neoforge
+[09čvc2026 14:16:01.949] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [prickle] Found status: BETA Current: 21.8.2 Target: 21.8.2
+[09čvc2026 14:16:01.950] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [toms_storage] Starting version check at https://raw.githubusercontent.com/tom5454/Toms-Storage/master/version-check-nf.json
+[09čvc2026 14:16:01.998] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[09čvc2026 14:16:02.115] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [toms_storage] Found status: BETA Current: 2.6.0 Target: 2.6.0
+[09čvc2026 14:16:02.145] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/tomat/Documents/NeoForge%20Server/libraries/net/minecraft/server/1.21.8-20250717.133445/server-1.21.8-20250717.133445-srg.jar%23167!/assets/.mcassetsroot' uses unexpected schema
+[09čvc2026 14:16:02.146] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/tomat/Documents/NeoForge%20Server/libraries/net/minecraft/server/1.21.8-20250717.133445/server-1.21.8-20250717.133445-srg.jar%23167!/data/.mcassetsroot' uses unexpected schema
+[09čvc2026 14:16:04.066] [Worker-Main-3/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.neoforge.NeoForgePlatform
+[09čvc2026 14:16:04.100] [Worker-Main-3/INFO] [cz.mineornaments.MineOrnaments/]: [MineOrnaments] Registering /mine commands
+[09čvc2026 14:16:04.103] [Worker-Main-3/INFO] [cz.mineornaments.MineOrnaments/]: [MineOrnaments] /mine commands registered successfully
+[09čvc2026 14:16:04.477] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_auto_smelt_ornament' from 'mineornaments:recipe/unfinished_auto_smelt_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:molten_copper_flake"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:molten_copper_flake"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:molten_copper_flake"}; Second: Not a string: {"item":"mineornaments:molten_copper_flake"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:molten_copper_flake"}]']
+[09čvc2026 14:16:04.478] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_durability_ornament' from 'mineornaments:recipe/unfinished_durability_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:resonant_crystal_shard"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:resonant_crystal_shard"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:resonant_crystal_shard"}; Second: Not a string: {"item":"mineornaments:resonant_crystal_shard"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:resonant_crystal_shard"}]']
+[09čvc2026 14:16:04.479] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_haste_ornament' from 'mineornaments:recipe/unfinished_haste_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:refined_haste_powder"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:refined_haste_powder"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:refined_haste_powder"}; Second: Not a string: {"item":"mineornaments:refined_haste_powder"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:refined_haste_powder"}]']
+[09čvc2026 14:16:04.480] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_lucky_ornament' from 'mineornaments:recipe/unfinished_lucky_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:lucky_crystal_dust"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:lucky_crystal_dust"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:lucky_crystal_dust"}; Second: Not a string: {"item":"mineornaments:lucky_crystal_dust"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:lucky_crystal_dust"}]']
+[09čvc2026 14:16:04.481] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_magnet_ornament' from 'mineornaments:recipe/unfinished_magnet_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:radiant_dust"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:radiant_dust"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:radiant_dust"}; Second: Not a string: {"item":"mineornaments:radiant_dust"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:radiant_dust"}]']
+[09čvc2026 14:16:04.482] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_tunnel_ornament' from 'mineornaments:recipe/unfinished_tunnel_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:resonant_crystal_shard"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:resonant_crystal_shard"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:resonant_crystal_shard"}; Second: Not a string: {"item":"mineornaments:resonant_crystal_shard"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:resonant_crystal_shard"}]']
+[09čvc2026 14:16:04.483] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_vein_ornament' from 'mineornaments:recipe/unfinished_vein_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:emerald_pulse_shard"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:emerald_pulse_shard"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:emerald_pulse_shard"}; Second: Not a string: {"item":"mineornaments:emerald_pulse_shard"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:emerald_pulse_shard"}]']
+[09čvc2026 14:16:04.483] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_vertical_ornament' from 'mineornaments:recipe/unfinished_vertical_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:deep_lapis_essence"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:deep_lapis_essence"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:deep_lapis_essence"}; Second: Not a string: {"item":"mineornaments:deep_lapis_essence"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:deep_lapis_essence"}]']
+[09čvc2026 14:16:04.484] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_wide_ornament' from 'mineornaments:recipe/unfinished_wide_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:resonant_crystal_shard"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:resonant_crystal_shard"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:resonant_crystal_shard"}; Second: Not a string: {"item":"mineornaments:resonant_crystal_shard"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:resonant_crystal_shard"}]']
+[09čvc2026 14:16:04.484] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file 'mineornaments:unfinished_xp_ornament' from 'mineornaments:recipe/unfinished_xp_ornament.json': DataResult.Error['Map entry 'A' : Failed to parse either. First: Input does not contain a key [type]: MapLike[{"item":"mineornaments:deep_lapis_essence"}]; Second: Failed to parse either. First: Not a string: {"item":"mineornaments:deep_lapis_essence"}; Second: Failed to parse either. First: Not a json array: {"item":"mineornaments:deep_lapis_essence"}; Second: Not a string: {"item":"mineornaments:deep_lapis_essence"}; Input does not contain a key [neoforge:ingredient_type]: MapLike[{"item":"mineornaments:deep_lapis_essence"}]']
+[09čvc2026 14:16:04.656] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 2069 recipes
+[09čvc2026 14:16:04.691] [main/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2082 advancements
+[09čvc2026 14:16:04.695] [main/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[09čvc2026 14:16:05.906] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.21.8
+[09čvc2026 14:16:05.907] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[09čvc2026 14:16:05.908] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[09čvc2026 14:16:05.908] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[09čvc2026 14:16:06.061] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[09čvc2026 14:16:06.187] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[09čvc2026 14:16:06.315] [Server thread/INFO] [com.tom.storagemod.StorageMod/]: Loaded Tom's Simple Storage config file toms_storage-server.toml
+[09čvc2026 14:16:06.374] [Server thread/INFO] [Framework/]: Loading server configs...
+[09čvc2026 14:16:06.389] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "hardcore"
+[09čvc2026 14:16:06.799] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[09čvc2026 14:16:08.173] [Worker-Main-7/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[09čvc2026 14:16:08.176] [Worker-Main-7/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[09čvc2026 14:16:08.178] [Worker-Main-7/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[09čvc2026 14:16:08.358] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1467 ms
+[09čvc2026 14:16:08.359] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (2.086s)! For help, type "help"
+[09čvc2026 14:16:08.416] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[09čvc2026 14:17:10.181] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Server empty for 60 seconds, pausing
+[09čvc2026 14:20:23.946] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[09čvc2026 14:20:23.947] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[09čvc2026 14:20:23.947] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[09čvc2026 14:20:23.992] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Můj Hardcore]'/minecraft:overworld
+[09čvc2026 14:20:24.032] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Můj Hardcore]'/minecraft:the_end
+[09čvc2026 14:20:24.045] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Můj Hardcore]'/minecraft:the_nether
+[09čvc2026 14:20:24.067] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (hardcore): All chunks are saved
+[09čvc2026 14:20:24.067] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[09čvc2026 14:20:24.067] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[09čvc2026 14:20:24.067] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[09čvc2026 14:20:24.149] [Server thread/INFO] [Framework/]: Unloading server configs...
+[09čvc2026 14:20:24.150] [Server thread/INFO] [Framework/]: Finished unloading server configs
